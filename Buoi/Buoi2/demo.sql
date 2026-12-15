@@ -50,5 +50,13 @@ INSERT into "users" ("fullName", "email") VALUES
 
 
 create table "order" (
+	"id" SERIAL primary key,
+	"userId" int,
+	"foodId" int,
 	
+-- 	FOREIGN KEY ("userId") REFERENCES "users"("id"),
+-- 	FOREIGN KEY ("foodId") REFERENCES "foods"("id"),
+
+	"createdAt" timestamp not null default CURRENT_TIMESTAMP,
+	"updatedAt" timestamp not null default CURRENT_TIMESTAMP
 )
