@@ -60,3 +60,10 @@ create table "order" (
 	"createdAt" timestamp not null default CURRENT_TIMESTAMP,
 	"updatedAt" timestamp not null default CURRENT_TIMESTAMP
 )
+
+INSERT INTO "orders" 	("userId", "foodId") VALUES
+						(1, 2),
+						(3, 1),
+						(2, 5),
+						(1, 3),
+						(3, 2);
