@@ -67,3 +67,14 @@ INSERT INTO "orders" 	("userId", "foodId") VALUES
 						(2, 5),
 						(1, 3),
 						(3, 2);
+
+-- INNER JOIN
+SELECT *
+FROM "orders"
+INNER JOIN "users" ON "orders"."userId" = "users"."id"
+INNER JOIN "foods" ON "orders"."foodId" = "foods"."id"
+
+-- LEFT JOIN & RIGHT JOIN
+SELECT *
+FROM "orders"
+RIGHT JOIN "users" ON "orders"."userId" = "users"."id"
