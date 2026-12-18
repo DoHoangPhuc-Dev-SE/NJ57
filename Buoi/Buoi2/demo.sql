@@ -78,3 +78,11 @@ INNER JOIN "foods" ON "orders"."foodId" = "foods"."id"
 SELECT *
 FROM "orders"
 RIGHT JOIN "users" ON "orders"."userId" = "users"."id"
+
+-- CROSS JOIN
+SELECT *
+FROM "orders"
+CROSS JOIN "users"
+
+-- Tìm 5 người đã like nhà hàng nhiều nhất
+-- Tìm 5 người đã order thức ăn nhiều nhất
