@@ -86,3 +86,16 @@ CROSS JOIN "users"
 
 -- Tìm 5 người đã like nhà hàng nhiều nhất
 -- Tìm 5 người đã order thức ăn nhiều nhất
+
+SELECT *
+FROM "orders"
+INNER JOIN "users" ON "orders"."userId" = "users"."id"
+GROUP BY "userId"
+-- ERROR:  column "orders.id" must appear in the GROUP BY clause or be used in an aggregate function
+
+
+SELECT "userId", "id", "email", "fullName"
+FROM "orders"
+INNER JOIN "users" ON "orders"."userId" = "users"."id"
+GROUP BY "userId"
+-- ERROR:  column reference "id" is ambiguous
